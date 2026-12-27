@@ -930,8 +930,8 @@ function AuditPanel(props: {
         <span className="font-mono-code text-sm text-amber-300">04</span>
         <h3 className="font-display text-2xl font-bold text-slate-50 sm:text-3xl">Audit and Citations</h3>
       </div>
-      <div className="mt-5 grid gap-5 lg:grid-cols-2">
-        <div>
+      <div className="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <div className="min-w-0">
           <p className="text-sm text-slate-300">Paste any Patchclasp receipt JSON to run cryptographic integrity and tamper detection.</p>
           <textarea
             value={paste}
@@ -987,7 +987,7 @@ function AuditPanel(props: {
             </div>
           )}
         </div>
-        <div>
+        <div className="min-w-0">
           <div className="flex items-center justify-between">
             <h4 className="font-display text-lg font-bold text-slate-100">Receipt Ledger</h4>
             <span className="text-xs text-slate-400">{ledger.length} recent</span>
